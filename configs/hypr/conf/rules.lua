@@ -51,6 +51,8 @@ hl.window_rule({
 })
 
 -- Apps
+-- Browsers open on workspace 1.
+hl.window_rule({ match = { class = "^(firefox|zen|[Bb]rave.*)$" }, workspace = "1" })
 hl.window_rule({ match = { class = "^(.*\\.exe)$", float = true }, monitor = PRIMARY_MONITOR, center = true, fullscreen_state = 0 })
 hl.window_rule({ match = { class = "^(.*[Ll]auncher.*)$" }, float = true, monitor = PRIMARY_MONITOR })
 hl.window_rule({ match = { class = "^(vesktop|discord)$" }, monitor = PRIMARY_MONITOR })
@@ -69,6 +71,13 @@ local terminals = "^(kitty|ghostty|[Kk]onsole|Alacritty|gnome-terminal|xfce[0-9]
 
 hl.window_rule({ match = { class = "^(firefox|zen|[Bb]rave.*)$" }, opacity = "1.0 override" })
 hl.window_rule({ match = { class = terminals }, opacity = "1.0 override" }) -- Override opacity in favor of terminal settings for opacity. If your terminal doesn't support transparency, you can remove this rule.
+-- Terminals: floating, centered, same size as Nautilus.
+hl.window_rule({
+    match  = { class = terminals },
+    float  = true,
+    center = true,
+    size   = { "max(monitor_w, monitor_h)*0.50", "min(monitor_w, monitor_h)*0.55" },
+})
 hl.window_rule({ match = { class = "^(mpv|.*plex.*|.*vlc.*|org\\.gnome\\.(Showtime|Loupe))$" }, opacity = "1.0 override" })
 
 -- Float Utility Windows
