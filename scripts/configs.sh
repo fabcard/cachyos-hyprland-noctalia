@@ -381,7 +381,7 @@ gsettings_set() {
   fi
 }
 
-# Dark mode, theme, icons and cursor for GTK apps.
+# Dark mode, theme, icons, cursor and font for GTK apps.
 apply_gsettings() {
   local ok_all=1 pair
   local settings=(
@@ -396,6 +396,7 @@ apply_gsettings() {
     # shellcheck disable=SC2086
     gsettings_set org.gnome.desktop.interface $pair 2>/dev/null || ok_all=0
   done
+  gsettings_set org.gnome.desktop.interface font-name "Inter 11" 2>/dev/null || ok_all=0
 
   if (( ok_all )); then
     ok "GTK dark mode and theme applied."

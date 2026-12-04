@@ -8,5 +8,6 @@
 # apps started with "uwsm app" in the Hyprland keybinds.
 
 [shell]
+font_family = "Inter"
 polkit_agent = true
 launch_apps_as_systemd_services = true

@@ -147,7 +147,7 @@ uninstall_configs() {
   done < <(installer_files)
   prune_empty_dirs
 
-  for key in color-scheme gtk-theme icon-theme cursor-theme cursor-size; do
+  for key in color-scheme gtk-theme icon-theme cursor-theme cursor-size font-name; do
     gsettings_reset org.gnome.desktop.interface "$key" 2>/dev/null || true
   done
 

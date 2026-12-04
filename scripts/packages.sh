@@ -56,6 +56,7 @@ OPTIONAL_PKGS=(
   udisks2
   exfatprogs
   ntfs-3g
+  inter-font
   ttf-jetbrains-mono-nerd
   noto-fonts
   noto-fonts-emoji
