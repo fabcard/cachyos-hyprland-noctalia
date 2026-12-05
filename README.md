@@ -50,7 +50,7 @@ bash install.sh
 - System: `pipewire`, `wireplumber`, `pipewire-pulse`, `networkmanager`, `polkit`, `gnome-keyring`, `dconf`, `xdg-utils`
 - Clipboard, screenshots and tools: `wl-clipboard`, `grim`, `slurp`, `hyprpicker`, `btop`, `fastfetch`
 - Terminal and theme: `kitty`, `xdg-terminal-exec`, `nwg-look`, `adw-gtk-theme`, `adwaita-icon-theme`, `adwaita-icon-theme-legacy`, `breeze-icons`, `qt6ct`, `qt6-wayland`
-- Apps: `nautilus`, `loupe`, `papers`, `gnome-text-editor`, `gnome-calculator`, `decibels`, `showtime`, `brave-origin-bin`
+- Apps: `nautilus`, `loupe`, `papers`, `gnome-text-editor`, `gnome-calculator`, `pavucontrol`, `decibels`, `showtime`, `brave-origin-bin`
 - Disks and files: `gvfs`, `gvfs-mtp`, `udisks2`, `exfatprogs`, `ntfs-3g`, `xdg-user-dirs-gtk`
 - Fonts: `inter-font`, `ttf-jetbrains-mono-nerd`, `noto-fonts`, `noto-fonts-cjk`, `noto-fonts-emoji`
 - Optional: `bluez`, `bluez-utils`, `gvfs-smb`
