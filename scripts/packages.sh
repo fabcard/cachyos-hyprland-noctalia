@@ -48,6 +48,7 @@ OPTIONAL_PKGS=(
   papers
   gnome-text-editor
   gnome-calculator
+  pavucontrol
   decibels
   showtime
   brave-origin-bin
