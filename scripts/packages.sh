@@ -59,6 +59,7 @@ OPTIONAL_PKGS=(
   inter-font
   ttf-jetbrains-mono-nerd
   noto-fonts
+  noto-fonts-cjk
   noto-fonts-emoji
   xdg-user-dirs-gtk
   hyprpicker
